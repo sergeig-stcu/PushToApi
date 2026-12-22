@@ -7,7 +7,7 @@
 
   <ItemGroup>
     <PackageReference Include="RazorEngine.NetCore" Version="2.2.6" />
-    <PackageReference Include="YamlDotNet" Version="8.1.2" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
